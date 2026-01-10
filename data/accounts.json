@@ -1,0 +1,374 @@
+[
+  {
+    "username": "steam_76561198419559590",
+    "displayName": "GoldZera",
+    "createdAt": "2026-01-04",
+    "steam": {
+      "id": "76561198419559590",
+      "displayName": "GoldZera",
+      "avatar": "https://avatars.steamstatic.com/4ab3db0761bdfb0b02c32de00e0924e1270cf81a_full.jpg"
+    },
+    "stats": {
+      "wins": 1,
+      "podiums": 1,
+      "points": 1
+    },
+    "email": "",
+    "role": "admin",
+    "lastLogin": "2026-01-04",
+    "isActive": true
+  },
+  {
+    "username": "steam_76561199217542987",
+    "displayName": "Arthurヅ",
+    "createdAt": "2026-01-05",
+    "steam": {
+      "id": "76561199217542987",
+      "displayName": "Arthurヅ",
+      "avatar": "https://avatars.steamstatic.com/0c26361ac7da0b1275afc814d9336b340c1243fa_full.jpg"
+    },
+    "stats": {
+      "wins": 1,
+      "podiums": 0,
+      "points": 0
+    },
+    "email": "",
+    "role": "admin",
+    "lastLogin": "2026-01-09",
+    "isActive": true
+  },
+  {
+    "username": "steam_76561199248024032",
+    "displayName": "Éverton Machado",
+    "createdAt": "2026-01-05T18:48:10.824Z",
+    "steam": {
+      "id": "76561199248024032",
+      "displayName": "Éverton Machado",
+      "avatar": "https://avatars.steamstatic.com/a12e9f457a3d86d24177614e9ee5bfc783243b28_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198032078501",
+    "displayName": "wezzy",
+    "createdAt": "2026-01-05T18:49:04.916Z",
+    "steam": {
+      "id": "76561198032078501",
+      "displayName": "wezzy",
+      "avatar": "https://avatars.steamstatic.com/e1147cb16295a5bc852fbe6574c27d4226fcb71f_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199274676041",
+    "displayName": "matheusfn",
+    "createdAt": "2026-01-05T18:51:32.078Z",
+    "steam": {
+      "id": "76561199274676041",
+      "displayName": "matheusfn",
+      "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199256439948",
+    "displayName": "toddyn",
+    "createdAt": "2026-01-05T19:21:17.069Z",
+    "steam": {
+      "id": "76561199256439948",
+      "displayName": "toddyn",
+      "avatar": "https://avatars.steamstatic.com/93cb6472c07724ecd5802340553c2bb167dad975_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199646415527",
+    "displayName": "BRAIA",
+    "createdAt": "2026-01-09",
+    "steam": {
+      "id": "76561199646415527",
+      "displayName": "BRAIA",
+      "avatar": "https://avatars.steamstatic.com/2d78a53d3efdccd5d29ac676637c775166348c7e_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    },
+    "email": "",
+    "role": "admin",
+    "lastLogin": "2026-01-09",
+    "isActive": true
+  },
+  {
+    "username": "steam_76561199384495746",
+    "displayName": "viniciusdut.14",
+    "createdAt": "2026-01-09T19:08:42.793Z",
+    "steam": {
+      "id": "76561199384495746",
+      "displayName": "viniciusdut.14",
+      "avatar": "https://avatars.steamstatic.com/e1dde7fe207a397634580d4755f7890ccf24ddd7_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199069701562",
+    "displayName": "Emilluv",
+    "createdAt": "2026-01-09T19:09:28.019Z",
+    "steam": {
+      "id": "76561199069701562",
+      "displayName": "Emilluv",
+      "avatar": "https://avatars.steamstatic.com/7cd66be974cf3827c26e8b86a38c1d092cc1752d_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198848646543",
+    "displayName": "darosaschuh SKINS",
+    "createdAt": "2026-01-09T19:16:30.294Z",
+    "steam": {
+      "id": "76561198848646543",
+      "displayName": "darosaschuh SKINS",
+      "avatar": "https://avatars.steamstatic.com/1fa48f3adeb9594213eb5579244b70f7430ff46e_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198446497063",
+    "displayName": "wezz_souz",
+    "createdAt": "2026-01-09T19:20:01.744Z",
+    "steam": {
+      "id": "76561198446497063",
+      "displayName": "wezz_souz",
+      "avatar": "https://avatars.steamstatic.com/acf67207768cdc5be5f09aca6a9f7830bf27d6f7_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198337791663",
+    "displayName": "Alexsandro",
+    "createdAt": "2026-01-09T19:25:35.109Z",
+    "steam": {
+      "id": "76561198337791663",
+      "displayName": "Alexsandro",
+      "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198411649582",
+    "displayName": "Mahiro Satou",
+    "createdAt": "2026-01-09T19:33:01.821Z",
+    "steam": {
+      "id": "76561198411649582",
+      "displayName": "Mahiro Satou",
+      "avatar": "https://avatars.steamstatic.com/cb8d55cc0d2a9fa6c0c6e5df21958e6efb067281_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199487521343",
+    "displayName": "sently",
+    "createdAt": "2026-01-09T19:38:35.533Z",
+    "steam": {
+      "id": "76561199487521343",
+      "displayName": "sently",
+      "avatar": "https://avatars.steamstatic.com/9b107831171232d0d3bcd539c093050394c7cf86_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198056157292",
+    "displayName": "Lucas90k",
+    "createdAt": "2026-01-09T19:41:49.193Z",
+    "steam": {
+      "id": "76561198056157292",
+      "displayName": "Lucas90k",
+      "avatar": "https://avatars.steamstatic.com/a41bba94e272038c2f62d704f0b8e689592e52e3_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199762500455",
+    "displayName": "Norafawn",
+    "createdAt": "2026-01-09T20:20:12.650Z",
+    "steam": {
+      "id": "76561199762500455",
+      "displayName": "Norafawn",
+      "avatar": "https://avatars.steamstatic.com/5b887c8d0a24f1a6d545bb5c9cede117371ccbf8_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198817009837",
+    "displayName": "Nuynux",
+    "createdAt": "2026-01-09T20:23:02.348Z",
+    "steam": {
+      "id": "76561198817009837",
+      "displayName": "Nuynux",
+      "avatar": "https://avatars.steamstatic.com/55a9df7a668cb62f3933a0f40fcac82b205c7aea_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199085596117",
+    "displayName": "iwprimo",
+    "createdAt": "2026-01-09T20:31:01.285Z",
+    "steam": {
+      "id": "76561199085596117",
+      "displayName": "iwprimo",
+      "avatar": "https://avatars.steamstatic.com/920a52d890f77ba9320b48bec93d9f0212b180e8_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561198438448273",
+    "displayName": "Tsuynaki",
+    "createdAt": "2026-01-09T20:46:31.683Z",
+    "steam": {
+      "id": "76561198438448273",
+      "displayName": "Tsuynaki",
+      "avatar": "https://avatars.steamstatic.com/dd19b6ad3e2509978b400f5b608e7d8ec98ff2eb_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199143690351",
+    "displayName": "VonLizyz",
+    "createdAt": "2026-01-09T20:47:09.239Z",
+    "steam": {
+      "id": "76561199143690351",
+      "displayName": "VonLizyz",
+      "avatar": "https://avatars.steamstatic.com/75ac2a16cb96529ac66a1830737ec26b452774f3_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199861866490",
+    "displayName": "VH MIRA TORTA",
+    "createdAt": "2026-01-10T00:27:39.673Z",
+    "steam": {
+      "id": "76561199861866490",
+      "displayName": "VH MIRA TORTA",
+      "avatar": "https://avatars.steamstatic.com/853c63671fe6e4c79084eda353daaf5575d2c22a_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199171693337",
+    "displayName": "quefazebrekchecki",
+    "createdAt": "2026-01-10T02:10:28.669Z",
+    "steam": {
+      "id": "76561199171693337",
+      "displayName": "quefazebrekchecki",
+      "avatar": "https://avatars.steamstatic.com/539220da76b1d10c85de622aad5354a77b809f54_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199334552420",
+    "displayName": "_EduKK",
+    "createdAt": "2026-01-10T02:33:21.143Z",
+    "steam": {
+      "id": "76561199334552420",
+      "displayName": "_EduKK",
+      "avatar": "https://avatars.steamstatic.com/0e96fd1da4c91017a7c1de980d6361b139e6831d_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  },
+  {
+    "username": "steam_76561199472827756",
+    "displayName": "𝑩𝑵",
+    "createdAt": "2026-01-10T03:30:10.617Z",
+    "steam": {
+      "id": "76561199472827756",
+      "displayName": "𝑩𝑵",
+      "avatar": "https://avatars.steamstatic.com/0b67154d2f4f38d10531b3751fb79189ac546c21_full.jpg"
+    },
+    "stats": {
+      "wins": 0,
+      "podiums": 0,
+      "points": 0
+    }
+  }
+]
